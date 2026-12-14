@@ -1,6 +1,8 @@
 # 车架连线训练器 · Frame Connect Trainer
 
-**▶ 在线试玩：https://leranger1003.github.io/frame-connect-trainer/** — 手机自动进移动版，点开即玩，不用安装、不用部署。
+**▶ 在线试玩：https://leranger1003.github.io/frame-connect-trainer/** — 点开即玩，手机自动进移动版，不用安装、不用部署。
+
+也可以直接开 [桌面版](https://leranger1003.github.io/frame-connect-trainer/desktop.html) ｜ [移动版](https://leranger1003.github.io/frame-connect-trainer/mobile.html)。
 
 屏幕上散落着车架的 32 个端点，点两个点就连一根管，试着把整副钢管车架拼出来——标准答案 52 根。连完提交，看正确率和一场像素烟花。
 
@@ -16,7 +18,7 @@ Thirty-two frame nodes float in 3D. Click two of them to weld a tube, and try to
 
 ## 文件
 
-`index.html` 入口（按设备分流）、`desktop.html`、`mobile.html`、`mark.png` / `mark_rev.png` 队徽、`LICENSE`。纯 HTML + 原生 JS，单文件零依赖。
+`index.html` 入口（按设备分流）、`desktop.html`、`mobile.html`、`mark.png` / `mark_rev.png` 队徽（已内联）、`LICENSE`。纯 HTML + 原生 JS，单文件零依赖。
 
 页面坐标为等比缩放后的示意尺寸，不含真实赛车几何。
 
