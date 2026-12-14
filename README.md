@@ -9,8 +9,6 @@ Click to enter — mobile or desktop is detected for you.
 32 个端点，连成 52 根管，把一副巴哈钢管车架的拓扑自己拼一遍。
 Connect 32 nodes into the 52 tubes of a Baja tubular space frame, and rebuild its topology by hand.
 
-来历：毕设「悬架硬点驱动的钢管车架参数化建模」的副产品——先给自己核对拓扑，后来发现训练新队员认车架更合适。
-Origin: a side product of my thesis on hardpoint-driven parametric modelling of tubular space frames — first a topology check for myself, then a trainer for new team members.
 
 ## 怎么玩 / How to play
 
@@ -26,9 +24,6 @@ Origin: a side product of my thesis on hardpoint-driven parametric modelling of 
 `index.html` 入口（识别设备，推荐版本；点按钮进入）· entry page, device-aware ·
 `desktop.html` · `mobile.html` · `mark.png` / `mark_rev.png` 队徽（已内联 · inlined）· `LICENSE`.
 纯 HTML + 原生 JS，单文件零依赖 / plain HTML + vanilla JS, single file, no dependencies.
-
-页面坐标为等比缩放的示意尺寸，不含真实赛车几何。
-Coordinates are scaled for illustration only — not real vehicle geometry.
 
 ---
 
