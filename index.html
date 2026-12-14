@@ -77,15 +77,12 @@
     tag.textContent = 'MOBILE';
     alt.href = 'desktop.html';
     alt.textContent = '换成桌面版 / Desktop version';
-    hint.textContent = '手机建议横屏玩，单指旋转、双指缩放。即将进入…';
+    hint.textContent = '手机建议横屏玩：单指旋转、双指缩放，轻点两个端点连管。';
   } else {
-    hint.textContent = '桌面端用鼠标：中键拖动平移、中键加左键旋转、滚轮缩放。即将进入…';
+    hint.textContent = '桌面端用鼠标：中键拖动平移、中键加左键旋转、滚轮缩放，左键点两个端点连管。';
   }
 
-  // 让"点开链接就能玩"更顺：短暂展示说明后自动进入对应版本
-  setTimeout(function () {
-    try { location.replace(go.href); } catch (e) {}
-  }, 1200);
+  // 不再自动跳转：停在封面，由你自己点「进入训练」。按设备只决定推荐哪个版本。
 })();
 </script>
 </body>
